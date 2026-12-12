@@ -1,0 +1,10 @@
+{
+  "name": "lets-sail-icons",
+  "private": true,
+  "version": "1.0.1",
+  "license": "MIT",
+  "scripts": {
+    "build": "node --check src/main.js && node -e \"require('node:fs').copyFileSync('src/main.js', 'main.js')\"",
+    "test": "node --test tests/*.test.cjs"
+  }
+}
