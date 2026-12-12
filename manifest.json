@@ -1,7 +1,7 @@
 {
   "id": "lets-sail-icons",
   "name": "Lets Sail Icons",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.6.0",
   "description": "Choose icons, line colors, and backgrounds for top-level folders in the file explorer. Works in light and dark modes.",
   "author": "Let's Write",

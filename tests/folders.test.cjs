@@ -10,7 +10,7 @@ async function fixture() {
   const context={module,document,CSS:{escape:s=>s},require:()=>({
     getLanguage:()=> 'en', Plugin:class {}, TFolder, Modal:class {}, PluginSettingTab:class {}
   })};
-  vm.runInNewContext(fs.readFileSync('src/main.js','utf8'),context);
+  vm.runInNewContext(fs.readFileSync('src/plugin.js','utf8'),context);
   const instance=new module.exports();
   Object.assign(instance,{app:{workspace:{on,iterateAllLeaves(){}},vault:{on}},registerEvent(){},addSettingTab(){},
     async loadData(){return {folders:[

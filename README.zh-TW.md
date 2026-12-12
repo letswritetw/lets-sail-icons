@@ -4,6 +4,8 @@
 
 ## 如何安裝？
 
+[開啟官方外掛頁](https://community.obsidian.md/plugins/lets-sail-icons)，點「Add to Obsidian」，或在 Obsidian 裡搜尋。
+
 1. 打開「設定 → 第三方外掛程式 → 瀏覽」，搜尋 **Lets Sail Icons**。
 2. 按「安裝」，再按「啟用」。
 

@@ -4,6 +4,8 @@ Pick an icon, a line color and a background for each top-level folder in the Obs
 
 [繁體中文說明](./README.zh-TW.md)
 
+[Open Lets Sail Icons in the community directory](https://community.obsidian.md/plugins/lets-sail-icons)
+
 ## Getting started
 
 1. Open Settings → Community plugins → Browse and search for **Lets Sail Icons**.
@@ -24,6 +26,6 @@ If you installed the earlier manual version, keep the same folder and preserve `
 
 ## Development
 
-Run `npm ci`, `npm test` and `npm run build` with Node.js 20 or newer. The build checks the JavaScript syntax and copies the readable source from `src/main.js` to `main.js`. No third-party libraries are bundled.
+Run `npm ci`, `npm test` and `npm run build` with Node.js 20 or newer. The build checks the JavaScript syntax and copies the readable source from `src/plugin.js` to `main.js`. No third-party libraries are bundled.
 
 Copyright © 2026 Let's Write · [MIT](LICENSE)
